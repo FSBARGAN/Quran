@@ -13,11 +13,13 @@
   <img src="https://img.shields.io/badge/DigitalOcean-Spaces-0080FF?style=flat-square&logo=digitalocean&logoColor=white" alt="DigitalOcean Spaces">
 </p>
 
+> **Status:** The bot account is no longer active, but the code is complete and ready to deploy. Add your own X credentials and page images (see [Setup](#-setup)) and it will start posting.
+
 ---
 
 ## ✨ How it works
 
-Every day at **02:00 (Riyadh time)**, a GitHub Actions workflow runs the bot, which:
+Once deployed, a GitHub Actions workflow runs the bot every day at **02:00 (Riyadh time)**. The bot:
 
 1. **Works out today's pages** from the number of days since `START_DATE`, two pages per day. No database or saved state is needed.
 2. **Downloads the two page images** from cloud storage (DigitalOcean Spaces CDN).
@@ -78,7 +80,7 @@ In the repo, go to **Settings → Secrets and variables → Actions** and add:
 | `START_DATE` | Day the bot posts page 1, e.g. `2025-10-07` |
 | `TIMEZONE` | e.g. `Asia/Riyadh` |
 
-The workflow then runs daily on its own. To run it now, open the **Actions** tab, choose **📖 Daily Quran Bot** and click **Run workflow**.
+The workflow then runs daily on its own. If GitHub has disabled the scheduled workflow after a long period of inactivity, re-enable it from the **Actions** tab. To run it now, open the **Actions** tab, choose **📖 Daily Quran Bot** and click **Run workflow**.
 
 ## 🧪 Running locally
 
